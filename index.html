@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jahid Hassan Babu | Civil Engineer & Interior Designer</title>
+    <link rel="icon" href="https://i.ibb.co/hJ88z1L/Whats-App-Image-2025-02-12-at-00-24-42-e1cc0729.jpg" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;700&family=Playfair+Display:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        /* Light Theme */
+        --bg-primary: #f8fafc;
+        --bg-secondary: #ffffff;
+        --primary-color: #ff014f;
+        --text-main: #0f172a;
+        --text-secondary: #475569;
+        --text-tertiary: #64748b;
+        --text-body: #334155;
+        --shadow-card: 0 10px 40px -10px rgba(0,0,0,0.08);
+        --shadow-card-hover: 0 20px 50px -12px rgba(0,0,0,0.12);
+        --shadow-btn: 0 4px 14px 0 rgba(0,0,0,0.1);
+      }
+
+      .dark {
+        /* Pro Dark Theme Variables */
+        --bg-primary: #0f1113;
+        --bg-secondary: #17191c;
+        --primary-color: #ff014f;
+        --text-main: #ffffff;
+        --text-secondary: #cbd5e1;
+        --text-tertiary: #94a3b8;
+        --text-body: #94a3b8;
+        --shadow-card: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        --shadow-card-hover: 0 35px 60px -15px rgba(255, 1, 79, 0.15);
+        --shadow-btn: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-size: 16px;
+      }
+
+      section {
+        scroll-margin-top: 100px !important;
+      }
+
+      body {
+        background-color: var(--bg-primary);
+        color: var(--text-body);
+        transition: background-color 0.4s ease, color 0.4s ease;
+        overflow-x: hidden;
+      }
+
+      .glass-card {
+        background: rgba(23, 25, 28, 0.7);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .card-shine {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .card-shine::after {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.03), transparent);
+        transform: rotate(45deg);
+        transition: 0.8s;
+      }
+
+      .card-shine:hover::after {
+        left: 100%;
+      }
+      
+      @media print {
+        @page { margin: 1cm; size: A4; }
+        body { background-color: white !important; color: black !important; }
+        nav, button, .fixed, #contact form, .bg-primary\/5, .bg-purple-500\/5 { display: none !important; }
+        section { page-break-inside: avoid; border-bottom: 1px solid #eee !important; padding: 2rem 0 !important; background: white !important; }
+        .shadow-card, .shadow-btn { box-shadow: none !important; border: 1px solid #ddd !important; }
+        h1, h2, h3 { color: black !important; }
+        p { color: #333 !important; }
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: 'var(--primary-color)',
+              'primary-hover': '#e60046',
+              dark: 'var(--bg-primary)',
+              'dark-light': 'var(--bg-secondary)',
+              body: 'var(--text-body)',
+              'real-white': '#ffffff',
+              white: 'var(--text-main)', 
+              gray: { 300: 'var(--text-secondary)', 400: 'var(--text-tertiary)' }
+            },
+            boxShadow: {
+              'card': 'var(--shadow-card)',
+              'card-hover': 'var(--shadow-card-hover)',
+              'btn': 'var(--shadow-btn)',
+            }
+          }
+        }
+      }
+    </script>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+        "@google/genai": "https://esm.sh/@google/genai@^1.39.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
